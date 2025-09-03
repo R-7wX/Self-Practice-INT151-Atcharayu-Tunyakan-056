@@ -1,0 +1,7 @@
+สรุปความก้าวหน้า (สัปดาห์ที่ 1–5)
+
+- Week 1: ฝึก Array, Object, Function เบื้องต้น
+- Week 2: ฝึก Array, Object, Function ขั้นสูง เช่น nested structures และ arrow functions
+- Week 3: ฝึก Array Methods เบื้องต้น เช่น push, pop, slice
+- Week 4: ฝึก Array Methods ขั้นสูง เช่น map, filter, reduce
+- Week 5: ฝึก JavaScript Modules แยกโค้ดออกเป็นไฟล์ย่อยและ import มาใช้

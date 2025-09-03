@@ -1,0 +1,1 @@
+- ฝึก Array Methods ขั้นสูง เช่น map, filter, reduce

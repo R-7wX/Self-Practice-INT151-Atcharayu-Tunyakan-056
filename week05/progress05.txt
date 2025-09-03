@@ -1,0 +1,1 @@
+- ฝึกใช้ JavaScript Modules แยกโค้ดเป็นไฟล์ย่อยและ import มาใช้งาน

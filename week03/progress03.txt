@@ -1,0 +1,1 @@
+- ฝึก Array Methods เบื้องต้น เช่น push, pop, slice
